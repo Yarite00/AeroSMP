@@ -1,0 +1,25 @@
+filename = 'create_flight_control-neoforge-0.8.3.jar'
+name = 'Create: Flight Control'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'create_flight_control-neoforge-0.8.3.jar'
+
+[download]
+hash = '6efa89db07e45fe8687e8d1abe8ca284d3fb1630'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9313228
+project-id = 1605193
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '676721'
+type = 'REQUIRED'

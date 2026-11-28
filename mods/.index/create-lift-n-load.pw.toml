@@ -1,0 +1,29 @@
+filename = 'Lift-n-Load-1.21.1-1.0c.jar'
+name = "Create: Lift n' Load |  Simulated/Aeronautics Addon"
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'Lift-n-Load-1.21.1-1.0c'
+
+[download]
+hash = '60ad240e61882701b611f762651bccd58a3dd232'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8309882
+project-id = 1517465
+
+[[x-prismlauncher-dependencies]]
+addonId = '676721'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1312371'
+type = 'REQUIRED'

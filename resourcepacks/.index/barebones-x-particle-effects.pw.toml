@@ -1,0 +1,18 @@
+filename = 'Bare Bones x Particle Effects 1.20.1.zip'
+name = 'Bare Bones x Particle Effects'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.20.1'
+
+[download]
+hash = '9369e3213705021b2908e3b1bf871d8cb41a0e5398784d215c20f50515857a2533362f0803cb1697d0b1384bba65ae5a256220fbc6f3d3902c775d90fd269812'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/rjTq6O2Z/versions/M63sGGmo/Bare Bones x Particle Effects 1.20.1.zip'
+
+[update.modrinth]
+mod-id = 'rjTq6O2Z'
+version = 'M63sGGmo'

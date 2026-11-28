@@ -1,0 +1,21 @@
+filename = 'bl_accessories_layer-1.2.2-neoforge+1.21.1.jar'
+name = 'Beltborne Lanterns: Accessories Layer'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'BL: Accessories Layer v1.2.2+1.21.1 [NeoForge]'
+
+[download]
+hash = 'f376a46fe48c61c9dacf76831253463354b73324'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7765662
+project-id = 1342341
+
+[[x-prismlauncher-dependencies]]
+addonId = '1337474'
+type = 'REQUIRED'

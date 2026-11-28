@@ -1,0 +1,21 @@
+filename = 'starterstructure-1.21.1-5.0.jar'
+name = 'Starter Structure'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '[Fabric/Forge/Neo] 1.21.1-5.0 | Starter Structure'
+
+[download]
+hash = '822c8940bfa68aa7bde7749f71c2e4c5ccbb87d1'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9281033
+project-id = 746391
+
+[[x-prismlauncher-dependencies]]
+addonId = '342584'
+type = 'REQUIRED'

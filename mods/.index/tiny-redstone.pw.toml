@@ -1,0 +1,18 @@
+filename = 'tinyredstone-1.21.1-6.1.6.jar'
+name = 'Tiny Redstone'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'tinyredstone-1.21.1-6.1.6.jar'
+
+[download]
+hash = 'c78ec4ce697f97eccee41643030a239410965a3f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8721640
+project-id = 453746

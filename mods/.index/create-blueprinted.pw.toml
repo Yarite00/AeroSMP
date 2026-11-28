@@ -1,0 +1,21 @@
+filename = 'create_blueprinted-2.2.6.jar'
+name = 'Create: Blueprinted'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Create: Blueprinted 2.2.6 (MC 1.21.1 Neoforge)'
+
+[download]
+hash = 'f7c80ce479069ac56d2316b8a1bc3fb0bd4aa9ff'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9390866
+project-id = 1487864
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'

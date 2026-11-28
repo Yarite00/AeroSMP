@@ -1,0 +1,25 @@
+filename = 'ccsconnector-0.0.2.jar'
+name = 'CC Synaxis Connector'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'ccsconnector-0.0.2-beta.jar'
+
+[download]
+hash = 'ac662fb8f12ab6f271a59adfcbbeb21b6ded1829'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8856946
+project-id = 1595292
+
+[[x-prismlauncher-dependencies]]
+addonId = '282001'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1526348'
+type = 'REQUIRED'

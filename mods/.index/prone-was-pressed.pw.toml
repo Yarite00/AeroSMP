@@ -1,0 +1,18 @@
+filename = 'prone_was_pressed-1.0.0-neoforge-1.21.1.jar'
+name = 'Prone was Pressed'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'prone_was_pressed-1.0.0-neoforge-1.21.1.jar'
+
+[download]
+hash = '684be42d92dc90a5848d04fc685cc890485c1ff2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5685893
+project-id = 1095563

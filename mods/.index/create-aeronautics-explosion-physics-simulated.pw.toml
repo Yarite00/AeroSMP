@@ -1,0 +1,18 @@
+filename = 'aeronautics_blast_physics-0.1.0.jar'
+name = 'Create Aeronautics: Explosion Physics (Simulated)'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'aeronautics_blast_physics-0.1.0.jar'
+
+[download]
+hash = '57bfb23f39e3381ba7b178db3a6af0e8d3d1834b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8861262
+project-id = 1691834

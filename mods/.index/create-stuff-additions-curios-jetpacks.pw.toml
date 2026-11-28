@@ -1,0 +1,29 @@
+filename = 'create_sa_curios_jetpacks-neoforge-1.21.1-1.2.4.jar'
+name = 'Create Stuff & Additions Curios Jetpacks'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'create_sa_curios_jetpacks-neoforge-1.21.1-1.2.4.jar'
+
+[download]
+hash = '253c412d8d782a01f7734716d778ae4a4c1739b8'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8373377
+project-id = 1557303
+
+[[x-prismlauncher-dependencies]]
+addonId = '309927'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '466792'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'

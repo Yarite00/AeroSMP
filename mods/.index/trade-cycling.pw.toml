@@ -1,0 +1,18 @@
+filename = 'trade-cycling-neoforge-1.21.1-1.0.23.jar'
+name = 'Trade Cycling'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '[NEOFORGE][1.21.1] Trade Cycling 1.21.1-1.0.23'
+
+[download]
+hash = 'e72bceb0d118839658f3eda9a60301b50fcef01c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9155549
+project-id = 570431

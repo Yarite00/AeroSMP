@@ -1,0 +1,21 @@
+filename = 'ftb-obsidian-21.1.1.jar'
+name = 'FTB Obsidian'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'FTB Obsidian 21.1.1'
+
+[download]
+hash = '0474ada1b420e4659c1e34c3d59e0ac54da11aee'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9331793
+project-id = 1448262
+
+[[x-prismlauncher-dependencies]]
+addonId = '404465'
+type = 'REQUIRED'

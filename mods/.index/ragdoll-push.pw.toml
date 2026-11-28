@@ -1,0 +1,21 @@
+filename = 'ragdollpushmod-1.1.jar'
+name = 'Ragdoll Push'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Ragdoll Push Mod 1.1'
+
+[download]
+hash = 'ceca68d267456295fc693ef59b94e31cd5b9be3d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8641812
+project-id = 1651263
+
+[[x-prismlauncher-dependencies]]
+addonId = '1572492'
+type = 'REQUIRED'

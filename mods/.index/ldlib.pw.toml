@@ -1,0 +1,21 @@
+filename = 'ldlib2-neoforge-1.21.1-2.2.45-all.jar'
+name = 'LDLib'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'LDLib2-1.21.1-2.2.45-neoforge'
+
+[download]
+hash = 'a26acbb03a1e640a9acf6c10abdb0774b86d6e9a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9384249
+project-id = 626676
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'

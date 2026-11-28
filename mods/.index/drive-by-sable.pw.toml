@@ -1,0 +1,18 @@
+filename = 'drivebysable-r2.0.4.jar'
+name = 'Drive-By-Sable'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'drivebysable-r2.0.4.jar'
+
+[download]
+hash = '354c2e529aa4a9c154a2f51595f39860eb3093a1'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9310540
+project-id = 1576519

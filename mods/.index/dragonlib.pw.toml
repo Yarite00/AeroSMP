@@ -1,0 +1,18 @@
+filename = 'dragonlib-3.1.0-beta.1+mc1.21.1-neoforge.jar'
+name = 'DragonLib'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '3.1.0-beta.1+1.21.1-neoforge'
+
+[download]
+hash = 'a0cd9bd30d0090e126f84b1cbe264275fe437ca7f676f4c14dc12c495828981601a574fcab91235e72eac9c8dd30cd6bdda3c78a62ab6c603e97371c05be4439'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/sbIsGaOV/versions/ZkzwhGm8/dragonlib-3.1.0-beta.1%2Bmc1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'sbIsGaOV'
+version = 'ZkzwhGm8'

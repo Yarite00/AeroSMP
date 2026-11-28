@@ -1,0 +1,18 @@
+filename = 'structure_generation_improver-2.0.1-neoforge-1.21.1.jar'
+name = 'Structure Generation Improver (SGI: Foundations!)'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'structure_generation_improver-2.0.1-neoforge-1.21.1.jar'
+
+[download]
+hash = '29cf2a6dc18c9698f9d86ccc4d95b88e4bbc306f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8923594
+project-id = 1473087

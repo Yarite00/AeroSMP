@@ -1,0 +1,46 @@
+filename = 'Bare Bones Connected Glass 1.21.11.zip'
+name = 'Bare Bones - Connected Glass'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [
+    '1.21',
+    '1.21.1',
+    '1.21.2 Pre-Release 1',
+    '1.21.2 Pre-Release 2',
+    '1.21.2-pre1',
+    '1.21.2-pre2',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11',
+    '24w33a',
+    '24w34a',
+    '24w35a',
+    '24w36a',
+    '24w37a',
+    '24w38a',
+    '24w39a',
+    '24w40a',
+    '24w44a',
+    '24w45a',
+    '24w46a'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.4.1'
+
+[download]
+hash = '33fdc36572eb61bb5a682b70427cc930fd1e0babd09f491ccbcbbf39e8172e8b96ec5f32c9b12102fc8e0fdd66ef5f6e69fca02b3b78e00bafe210f149b865a3'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/7vuMiTHm/versions/ylN5Dyo6/Bare Bones Connected Glass 1.21.11.zip'
+
+[update.modrinth]
+mod-id = '7vuMiTHm'
+version = 'ylN5Dyo6'

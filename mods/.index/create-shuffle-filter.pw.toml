@@ -1,0 +1,21 @@
+filename = 'create-shufflefilter-2.2.0-neo.jar'
+name = 'Create: Shuffle Filter'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'create-shufflefilter-2.2.0-neo'
+
+[download]
+hash = '276936832a29272e00cac3bb4e188859e10455b1'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8603482
+project-id = 1357568
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'

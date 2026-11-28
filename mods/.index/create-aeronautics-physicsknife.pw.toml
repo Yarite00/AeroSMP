@@ -1,0 +1,25 @@
+filename = 'sinfyukesmod-1.1.0-1.21.1.jar'
+name = 'Create Aeronautics: PhysicsKnife'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Create Aeronautics：PhysicsKnife'
+
+[download]
+hash = 'ff4035d19b8647ce205035f7c6195288c6b927f9'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8463060
+project-id = 1597942
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1312371'
+type = 'REQUIRED'

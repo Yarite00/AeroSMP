@@ -1,0 +1,29 @@
+filename = 'sophisticatedairtank-1.0.1-beta+1.21.1.jar'
+name = 'Create: Sophisticated Air Tank'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'sophisticatedairtank-1.0.1-beta+1.21.1.jar'
+
+[download]
+hash = '39d7dcad9458eb0dc308af175fa39f9d0d3709a3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8832708
+project-id = 1678915
+
+[[x-prismlauncher-dependencies]]
+addonId = '655608'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '422301'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'

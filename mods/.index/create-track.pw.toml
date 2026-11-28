@@ -1,0 +1,18 @@
+filename = 'tracks_plus-1.0.6b7.jar'
+name = 'Create:Tracks+'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'Create:Tracks+ 1.0.6beta7'
+
+[download]
+hash = 'a1df1c19211ce8288e241dc8c3f9167694b20a8f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9185485
+project-id = 1548863

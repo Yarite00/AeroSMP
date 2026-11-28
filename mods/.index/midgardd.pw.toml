@@ -1,0 +1,29 @@
+filename = 'midgard-1.1-1.21.1.jar'
+name = 'Midgardd'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Neomidgard-1.1'
+
+[download]
+hash = '5eabbc175931662f2d89cc78147558d492c361d7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8771710
+project-id = 1497043
+
+[[x-prismlauncher-dependencies]]
+addonId = '962544'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '840202'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '686836'
+type = 'REQUIRED'

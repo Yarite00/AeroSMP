@@ -1,0 +1,29 @@
+filename = 'cbcatfix-1.1.4.jar'
+name = 'CBC: Advanced technologies crash fix'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'cbcatfix-1.21.1-neoforge-1.1.4.jar'
+
+[download]
+hash = '4492395032a84cdef554f6de94084b60ea3889c3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9200297
+project-id = 1603954
+
+[[x-prismlauncher-dependencies]]
+addonId = '1152836'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '676721'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1180196'
+type = 'REQUIRED'

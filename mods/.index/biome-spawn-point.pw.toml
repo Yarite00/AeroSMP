@@ -1,0 +1,21 @@
+filename = 'biomespawnpoint-1.21.1-3.0.jar'
+name = 'Biome Spawn Point'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '[Fabric/Forge/Neo] 1.21.1-3.0 | Biome Spawn Point'
+
+[download]
+hash = '754a772f4e153949996cb46e93b119a152382d49'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9172506
+project-id = 695238
+
+[[x-prismlauncher-dependencies]]
+addonId = '342584'
+type = 'REQUIRED'

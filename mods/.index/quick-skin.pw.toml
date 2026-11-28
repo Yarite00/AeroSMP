@@ -1,0 +1,21 @@
+filename = 'Quick-Skin-NeoForge-1.21.1-4.0.0.jar'
+name = 'Quick Skin'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Quick-Skin-1.21.1-v4.0.0 [NeoForge]'
+
+[download]
+hash = '9bbfdc5802df4784d4ac0645ffbc890ab7d4a0f9'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9389709
+project-id = 1323980
+
+[[x-prismlauncher-dependencies]]
+addonId = '419699'
+type = 'REQUIRED'

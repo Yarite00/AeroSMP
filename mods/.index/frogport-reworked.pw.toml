@@ -1,0 +1,18 @@
+filename = 'create-frogport-reworked-1.0.1.jar'
+name = 'Create: Frogport Reworked'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'create-frogport-reworked-1.0.1.jar'
+
+[download]
+hash = 'e014c4219a7a1d96554a118215681f84b43ff877'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8575689
+project-id = 1629968
